@@ -1,0 +1,25 @@
+﻿doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Add Practicum Animal
+
+    form(action='/update-cobj', method='POST')
+      div
+        label(for='name') Name
+        input(type='text', id='name', name='name', required=true)
+
+      div
+        label(for='species') Species
+        input(type='text', id='species', name='species', required=true)
+
+      div
+        label(for='status') Status
+        input(type='text', id='status', name='status', required=true)
+
+      button(type='submit') Submit
+
+    p
+      a(href='/') Back to homepage
